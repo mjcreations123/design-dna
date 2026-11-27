@@ -99,25 +99,16 @@ permission to skip that pause.
 
 Find exactly ten distinct websites whose OVERALL designs would look good
 for what this project is building: its content, its visitor tasks and the
-look the client already has. The industry of a candidate is never a filter,
-never a search term and never a reason to keep or drop it. Motty, 2026-11-26,
-after a search began with a wig stylist's "beauty", "hair" and "salon" gallery
-tags:
+look the client already has. Industry plays no part in finding or choosing
+them, for or against. Never search by industry, never filter by it, never
+prefer or avoid any industry, and never reach for a particular industry as
+a pattern. A candidate is in the ten for one reason only: its design looks
+good and would carry this project's content (Motty, 2026-11-26).
 
-> "You do not need to get specific websites for this industry. You just need
-> to find websites whose designs would look good for what we are doing. I
-> don't care if you find me a website for a cemetery: if their design is
-> something we can use for our website, then let's do it. It does not have to
-> be for that specific thing."
-
-So browse the galleries by design (their newest, best-rated and award lists,
-and tags that describe a look or a layout such as light, minimal, pastel,
-typography, clean, dashboard, app, booking), never by the client's trade. Ask
-of each candidate only: would this design, carried over, look good holding
-this project's content? A plumbing website may suit a doctor's office; a
-cemetery may suit a salon. An earlier instruction to find sites in the "same
-overall category" as the build (Timbercrest, 2026-09-17) is superseded by
-this one. Do not choose a weak overall site merely because it has one
+Browse the galleries by design: their newest, best-rated and award lists,
+and tags that describe a look or a layout. An earlier instruction to find
+sites in the "same overall category" as the build (2026-09-17) is
+superseded. Do not choose a weak overall site merely because it has one
 attractive button or easy-to-copy effect.
 
 Inspect the current sites, including relevant page progression and phone
@@ -459,9 +450,8 @@ Additional candidates are researched when the user requests them.
 
 ## Reference selection is by design, not by industry
 
-Pick references from any genre for their design relationships and never for
-the client's industry. Do not search by industry at all (see step 1, owner
-directive 2026-11-26). Six faithful copies of forgettable sites make a
+Pick references for their design alone. Industry is never a reason to
+include or exclude a site (see step 1, owner directive 2026-11-26). Six faithful copies of forgettable sites make a
 forgettable site. When a client names another client's site, copy its
 structure and register, never its copy or claims.
 
